@@ -1,0 +1,52 @@
+/* Style de base pour le site */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #f9d423 0%, #ff4e50 100%);
+    min-height: 100vh;
+}
+header {
+    background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%);
+    color: #fff;
+    padding: 2em 1em 1em 1em;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+nav {
+    background: #fff;
+    padding: 1em;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border-bottom: 2px solid #43cea2;
+}
+nav a {
+    color: #ff4e50;
+    margin: 0 1em;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+nav a:hover {
+    color: #43cea2;
+}
+section {
+    margin: 2em auto;
+    max-width: 800px;
+    background: #fff;
+    padding: 2em;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(255,78,80,0.12);
+    color: #333;
+}
+footer {
+    background: linear-gradient(90deg, #43cea2 0%, #ff4e50 100%);
+    color: #fff;
+    text-align: center;
+    padding: 1em;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    font-size: 1em;
+    letter-spacing: 1px;
+}

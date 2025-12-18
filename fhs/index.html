@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfolio — Accueil</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root{
+      --bg:#0f172a; --fg:#e2e8f0; --muted:#94a3b8;
+      --primary:#22d3ee; --accent:#a78bfa; --card:#111827;
+    }
+
+    /* Layout plein écran : footer collé en bas */
+    html, body { height: 100%; margin:0; padding:0; }
+    body{
+      min-height: 100svh; display:flex; flex-direction: column;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial;
+      background: linear-gradient(180deg,#0b1220,#0f172a); color: var(--fg);
+      line-height: 1.6;
+    }
+    main{ flex:1; display:block; }
+
+    /* Conteneur & cartes */
+    .container{ max-width:1100px; margin:0 auto; padding:24px; }
+    .card{
+      background: radial-gradient(900px 300px at -10% -20%,rgba(34,211,238,.12),transparent 55%),
+      radial-gradient(700px 260px at 120% 10%,rgba(167,139,250,.12),transparent 55%),
+      var(--card);
+      border:1px solid rgba(255,255,255,.06); border-radius:20px; padding:24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+
+    /* Navbar */
+    .navbar{ position:sticky; top:0; z-index:50; backdrop-filter: blur(8px);
+      background: rgba(17,24,39,.75); border-bottom:1px solid rgba(255,255,255,.06); }
+    .navbar .inner{ display:flex; align-items:center; justify-content:space-between; padding:12px 24px; }
+    .brand{ display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--fg); font-weight:800; }
+    .brand .dot{ width:10px; height:10px; border-radius:9999px; background:var(--primary); box-shadow:0 0 18px var(--primary); }
+    nav ul{ display:flex; gap:12px; list-style:none; margin:0; padding:0; flex-wrap:wrap; }
+    nav a{ text-decoration:none; color:var(--fg); padding:8px 12px; border-radius:10px; border:1px solid transparent; opacity:.9; }
+    nav a:hover{ border-color:rgba(255,255,255,.12); opacity:1; }
+    nav a.active{ background:linear-gradient(90deg,var(--primary),var(--accent)); color:#0b1220; font-weight:800; }
+
+    /* Héros accueil */
+    .hero{ display:grid; grid-template-columns:1.1fr .9fr; gap:28px; align-items:center; margin-top:28px; }
+    h1{ font-size:44px; line-height:1.1; margin:0 0 10px; }
+    h2{ font-size:28px; margin:0 0 14px; }
+    p.lead{ color:var(--muted); font-size:18px; margin:0 0 18px; }
+    .badges{ display:flex; gap:10px; flex-wrap:wrap; margin:14px 0; }
+    .badge{ padding:6px 10px; border-radius:9999px; border:1px solid rgba(255,255,255,.12); font-size:14px; opacity:.95; }
+    .cta{ display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
+    .btn{ padding:10px 14px; border-radius:12px; text-decoration:none; border:1px solid rgba(255,255,255,.12); color:var(--fg); }
+    .btn.primary{ background:linear-gradient(90deg,var(--primary),var(--accent)); color:#0b1220; border:none; font-weight:800; }
+    .avatar{ width:100%; aspect-ratio:1/1; border-radius:20px; overflow:hidden; border:1px solid rgba(255,255,255,.06); }
+
+    /* Petites cartes "En bref" */
+    .grid{ display:grid; gap:16px; }
+    .grid.cols-3{ grid-template-columns:repeat(3,1fr); }
+
+    /* Footer */
+    footer{ border-top:1px solid rgba(255,255,255,.06); }
+    .footer-inner{ display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; padding:20px 24px; color:var(--muted); }
+
+    /* Responsive */
+    @media (max-width:900px){ .hero{ grid-template-columns:1fr; } }
+    @media (max-width:600px){ .grid.cols-3{ grid-template-columns:1fr; } }
+  </style>
+
+</head>
+<body>
+<div class="navbar">
+  <div class="inner container">
+    <a class="brand" href="index.html"><span class="dot"></span> Mon CV web</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="formation.html">Formation</a></li>
+        <li><a href="experiences.html">Expériences</a></li>
+        <li><a href="voyages.html">Voyages</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+      </ul>
+    </nav>
+
+
+  </div>
+</div>
+
+<main class="container">
+  <section class="hero">
+    <div>
+      <h1>Noah GUICHARD</h1>
+      <p class="lead">Étudiant en informatique • Développeur Full-Stack junior • Passionné d’algorithmes et de design.</p>
+      <div class="badges">
+        <span class="badge">HTML/CSS/JS</span>
+        <span class="badge">Java</span>
+        <span class="badge">Python</span>
+        <span class="badge">SQL</span>
+        <span class="badge">Git</span>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="experiences.html">Voir mes expériences</a>
+        
+      </div>
+    </div>
+    <div class="card">
+      <img class="avatar" src="aaa.jpg" alt="Photo de profil" />
+      <div style="margin-top:12px;color:#94a3b8"></div>
+    </div>
+  </section>
+
+  <section style="margin-top:28px">
+    <h2>En bref</h2>
+    <div class="grid cols-3">
+      <div class="card"><strong>2+ projets</strong><br><span style="color:#94a3b8">Académiques & perso</span></div>
+      <div class="card"><strong>Stack Web</strong><br><span style="color:#94a3b8">HTML, CSS, JS</span></div>
+      <div class="card"><strong>Soft skills</strong><br><span style="color:#94a3b8">Rigueur, Esprit d’équipe</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner container">
+    <span>© 2025 Ton Nom</span>
+    <span>Fait main en HTML/CSS</span>
+  </div>
+</footer>
+</body>
+</html>

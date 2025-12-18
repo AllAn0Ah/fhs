@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <title>Portfolio — Expériences</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <style>
+        :root{ --bg:#0f172a; --fg:#e2e8f0; --muted:#94a3b8; --primary:#22d3ee; --accent:#a78bfa; --card:#111827; }
+        html, body{ height:100%; margin:0; padding:0; }
+        body{
+            min-height:100svh; display:flex; flex-direction:column;
+            font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial;
+            background:linear-gradient(180deg,#0b1220,#0f172a); color:var(--fg);
+        }
+        main{ flex:1; display:block; }
+        .container{ max-width:1100px; margin:0 auto; padding:24px; }
+
+        /* Navbar */
+        .navbar{ position:sticky; top:0; z-index:50; backdrop-filter:blur(8px);
+            background:rgba(17,24,39,.75); border-bottom:1px solid rgba(255,255,255,.06); }
+        .navbar .inner{ display:flex; align-items:center; justify-content:space-between; padding:12px 24px; }
+        .brand{ display:flex; gap:10px; color:var(--fg); text-decoration:none; font-weight:800; }
+        .brand .dot{ width:10px; height:10px; border-radius:9999px; background:var(--primary); box-shadow:0 0 18px var(--primary); }
+        nav ul{ display:flex; gap:12px; list-style:none; margin:0; padding:0; flex-wrap:wrap; }
+        nav a{ text-decoration:none; color:var(--fg); padding:8px 12px; border-radius:10px; border:1px solid transparent; opacity:.9; }
+        nav a:hover{ border-color:rgba(255,255,255,.12); opacity:1; }
+        nav a.active{ background:linear-gradient(90deg,var(--primary),var(--accent)); color:#0b1220; font-weight:800; }
+
+        /* Expériences */
+        h1{ font-size:36px; margin:10px 0 20px; }
+        .grid{ display:grid; gap:16px; }
+        .grid.cols-2{ grid-template-columns:repeat(2,1fr); }
+        .card{ background:var(--card); border:1px solid rgba(255,255,255,.06); border-radius:16px; padding:18px; }
+        .meta{ color:var(--muted); font-size:14px; margin-bottom:6px; }
+
+        @media (max-width:900px){ .grid.cols-2{ grid-template-columns:1fr; } }
+
+        /* Footer */
+        footer{ border-top:1px solid rgba(255,255,255,.06); }
+    </style>
+</head>
+
+<body>
+<div class="navbar">
+    <div class="inner container">
+        <a class="brand" href="index.html"><span class="dot"></span> Mon CV web</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="formation.html">Formation</a></li>
+                <li><a class="active" href="experiences.html">Expériences</a></li>
+                <li><a href="voyages.html">Voyages</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+            </ul>
+        </nav>
+    </div>
+</div>
+
+<main class="container">
+    <h1>Expériences</h1>
+
+    <div class="grid cols-2">
+
+        <!-- Projet 1 -->
+        <div class="card">
+            <strong>2024 · Projet jeu « Tetris » (C)</strong>
+            <div class="meta">Programmation procédurale · SDL2</div>
+            <ul>
+                <li>Reproduction du gameplay original : pièces, rotation, collisions.</li>
+                <li>Gestion du rendu graphique et rafraîchissement des frames.</li>
+                <li>Travail sur la logique de grille et optimisation de la boucle de jeu.</li>
+            </ul>
+        </div>
+
+        <!-- Projet 2 -->
+        <div class="card">
+            <strong>2024 · Projet jeu de Golf (Python)</strong>
+            <div class="meta">Python · Pygame</div>
+            <ul>
+                <li>Simulation de trajectoires et gestion de la vitesse / friction.</li>
+                <li>Développement d’un système de niveaux avec obstacles.</li>
+                <li>Travail sur la physique basique + interface utilisateur.</li>
+            </ul>
+        </div>
+
+        <!-- Stage 1 -->
+        <div class="card">
+            <strong>2023 · Employé Polyvalent — Franprix</strong>
+            <div class="meta">Relation client · Logistique · Gestion de rayon</div>
+            <ul>
+                <li>Accueil et conseil auprès de la clientèle du quartier.</li>
+                <li>Mise en rayon, gestion du stock et tenue du magasin.</li>
+                <li>Adaptation à un rythme soutenu et à la polyvalence.</li>
+            </ul>
+        </div>
+
+        <!-- Stage 2 -->
+        <div class="card">
+            <strong>2025 · Stage Commercial — Botanic</strong>
+            <div class="meta">Vente · Merchandising · Contact client</div>
+            <ul>
+                <li>Conseil client pour l’aménagement et l’entretien des espaces verts.</li>
+                <li>Organisation et mise en valeur des produits en rayon.</li>
+                <li>Développement des compétences de communication et argumentation.</li>
+            </ul>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    <div class="container" style="color:#94a3b8;padding:16px 24px;">© 2025 Ton Nom</div>
+</footer>
+</body>
+</html>
